@@ -36,6 +36,7 @@ def main():
     urlset = ET.Element(f"{{{SITEMAP_NS}}}urlset")
     add_url(urlset, f"{base_url}/")
     add_url(urlset, f"{base_url}/blog.html")
+    add_url(urlset, f"{base_url}/architecture.html")
 
     for relative_url, lastmod in markdown_pages(ROOT / "postmortems", "post.html"):
         add_url(urlset, f"{base_url}/{relative_url}", lastmod)

@@ -42,7 +42,11 @@
       const response = await fetch('blogs/manifest.json');
       if (!response.ok) throw new Error('Không tải được danh mục bài viết.');
       const manifest = await response.json();
-      articles = (manifest.articles || []).sort((a, b) => new Date(b.date) - new Date(a.date));
+      // Articles without `section` belong to the Knowledge blog; other tabs set data-section on #blog-list.
+      const section = list.dataset.section || 'blog';
+      articles = (manifest.articles || [])
+        .filter(article => (article.section || 'blog') === section)
+        .sort((a, b) => new Date(b.date) - new Date(a.date));
 
       [...new Set(articles.map(article => article.category).filter(Boolean))]
         .sort((a, b) => a.localeCompare(b, 'vi'))

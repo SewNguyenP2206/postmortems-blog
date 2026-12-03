@@ -20,11 +20,16 @@
       if (!response.ok) throw new Error('Không tìm thấy bài viết.');
       const { meta, content } = parseFrontmatter(await response.text());
 
+      if (meta.section === 'architecture') {
+        document.querySelector('.section-nav [aria-current]')?.removeAttribute('aria-current');
+        document.querySelector('.section-nav a[href="architecture.html"]').setAttribute('aria-current', 'page');
+        document.querySelector('.post-back-btn').href = 'architecture.html';
+      }
       const title = meta.title || slug;
       const description = meta.summary || 'Bài viết kỹ thuật về AWS, Kubernetes và DevOps.';
       const canonicalUrl = `/blog-post.html?slug=${encodeURIComponent(slug)}`;
       setPageSEO({
-        title: `${title} | Knowledge Blog`,
+        title: `${title} | ${meta.section === 'architecture' ? 'AWS Architecture' : 'Knowledge Blog'}`,
         description,
         url: canonicalUrl,
         language: meta.language || 'vi',

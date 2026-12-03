@@ -16,6 +16,7 @@ on:
       - 'post.html'
       - 'blog.html'
       - 'blog-post.html'
+      - 'architecture.html'
       - 'css/**'
       - 'js/**'
       - '.github/workflows/**'
