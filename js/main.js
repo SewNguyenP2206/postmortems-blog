@@ -201,7 +201,6 @@ function renderPosts() {
   if (!filteredPosts.length) {
     container.innerHTML = `
       <div class="empty-state">
-        <div style="font-size:48px">📭</div>
         <div class="terminal-line">no postmortems found<span class="blink">_</span></div>
         <div style="font-size:12px;color:var(--text-muted)">Try adjusting your search or filters</div>
       </div>`;
@@ -265,7 +264,6 @@ function showLoading() {
 function showError(msg) {
   document.getElementById('posts-container').innerHTML = `
     <div class="empty-state">
-      <div style="font-size:40px">⚠️</div>
       <div class="terminal-line" style="color:var(--sev-p0)">error: ${msg}</div>
       <div style="font-size:12px;color:var(--text-muted)">
         Check network access and the postmortem files in the public GitHub repository.

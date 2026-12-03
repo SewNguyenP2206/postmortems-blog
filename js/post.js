@@ -458,7 +458,6 @@ function initScrollSpy() {
 function showError(msg) {
   document.getElementById('post-body').innerHTML = `
     <div class="empty-state">
-      <div style="font-size:40px">⚠️</div>
       <div class="terminal-line" style="color:var(--sev-p0)">error: ${msg}</div>
       <a href="index.html" class="post-back-btn" style="margin-top:16px">← Back to all postmortems</a>
     </div>`;

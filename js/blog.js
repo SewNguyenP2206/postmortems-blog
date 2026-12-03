@@ -24,6 +24,7 @@
     results.textContent = `${filtered.length} bài viết`;
     list.innerHTML = filtered.length ? filtered.map(article => `
       <a class="knowledge-card" href="blog-post.html?slug=${encodeURIComponent(article.slug)}">
+        <div class="knowledge-path">${escapeHTML(article.filename ? `blogs/${article.filename}` : article.slug)}</div>
         <div class="knowledge-card-top">
           <span class="knowledge-category">${escapeHTML(article.category || 'DevOps')}</span>
           <time datetime="${escapeHTML(article.date)}">${escapeHTML(window.BlogUtils.fmtDate(article.date))}</time>
