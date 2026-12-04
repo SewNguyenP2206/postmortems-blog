@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-03T10:39:36.772382+00:00",
-  "count": 8,
+  "generated_at": "2026-12-04T10:31:45.585171+00:00",
+  "count": 9,
   "articles": [
+    {
+      "slug": "2026-12-04-Cognito-SAML-bridge-HubSpot",
+      "filename": "2026-12-04-Cognito-SAML-bridge-HubSpot.md",
+      "title": "Khi Cognito không làm được SAML IdP: xây “cầu nối” SAML cho HubSpot bằng Lambda, KMS và DynamoDB",
+      "date": "2026-12-04",
+      "section": "architecture",
+      "category": "AWS Architecture",
+      "tags": [
+        "aws",
+        "cognito",
+        "saml",
+        "kms",
+        "lambda",
+        "dynamodb"
+      ],
+      "author": "Phú Nguyễn",
+      "summary": "Cognito chỉ đóng vai SAML Service Provider, trong khi HubSpot cần một IdP. Bài này kể cách xây hubspot-saml-bridge: một Lambda Java nói SAML với HubSpot, chỉ tin ID token Cognito, ký response bằng khoá KMS bất đối xứng và dùng state một lần trong DynamoDB."
+    },
     {
       "slug": "2026-12-03-WSO2-to-Cognito-lazy-migration",
       "filename": "2026-12-03-WSO2-to-Cognito-lazy-migration.md",
