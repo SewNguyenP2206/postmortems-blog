@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-04T10:31:45.585171+00:00",
-  "count": 9,
+  "generated_at": "2026-12-23T04:25:15.523904+00:00",
+  "count": 10,
   "articles": [
+    {
+      "slug": "2026-12-23-GitHub-Actions-OIDC-AWS",
+      "filename": "2026-12-23-GitHub-Actions-OIDC-AWS.md",
+      "title": "Bỏ access key khỏi CI/CD: vì sao chúng tôi chọn OIDC khi chuyển pipeline sang GitHub Actions",
+      "date": "2026-12-23",
+      "section": "architecture",
+      "category": "AWS Architecture",
+      "tags": [
+        "aws",
+        "github-actions",
+        "oidc",
+        "iam",
+        "cicd"
+      ],
+      "author": "Phú Nguyễn",
+      "summary": "Chuyển CI/CD từ GitLab tự host sang GitHub Actions, câu hỏi khó nhất là job lấy quyền gọi AWS từ đâu. Bài này so sánh access key, runner tự host và OIDC, giải thích vì sao chọn OIDC, cách cấu hình trust policy theo environment và những lỗi đã gặp."
+    },
     {
       "slug": "2026-12-04-Cognito-SAML-bridge-HubSpot",
       "filename": "2026-12-04-Cognito-SAML-bridge-HubSpot.md",
