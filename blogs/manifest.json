@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T04:47:41.790691+00:00",
-  "count": 11,
+  "generated_at": "2026-12-23T04:52:59.157662+00:00",
+  "count": 12,
   "articles": [
     {
       "slug": "2026-12-23-EKS-IRSA-pod-without-access-key",
@@ -36,6 +36,23 @@
       ],
       "author": "Phú Nguyễn",
       "summary": "Chuyển CI/CD từ GitLab tự host sang GitHub Actions, câu hỏi khó nhất là job lấy quyền gọi AWS từ đâu. Bài này so sánh access key, runner tự host và OIDC, giải thích vì sao chọn OIDC, cách cấu hình trust policy theo environment và những lỗi đã gặp."
+    },
+    {
+      "slug": "2026-12-23-Lambda-SnapStart-version-alias",
+      "filename": "2026-12-23-Lambda-SnapStart-version-alias.md",
+      "title": "Lambda SnapStart, version và alias: vì sao một con trỏ tên live đáng giá hơn bạn nghĩ",
+      "date": "2026-12-23",
+      "section": "architecture",
+      "category": "AWS Architecture",
+      "tags": [
+        "aws",
+        "lambda",
+        "snapstart",
+        "java",
+        "deployment"
+      ],
+      "author": "Phú Nguyễn",
+      "summary": "SnapStart cắt cold start của Lambda Java, nhưng chỉ chạy trên version đã publish. Muốn dùng nó, chúng tôi phải chuyển sang mô hình version + alias, và nhận ra các Lambda Node.js còn lại đang gọi thẳng $LATEST: không rollback được, không biết đang chạy bản nào. Bài này kể cả hai chuyện và kế hoạch trả món nợ đó."
     },
     {
       "slug": "2026-12-04-Cognito-SAML-bridge-HubSpot",
