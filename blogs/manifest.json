@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-23T04:25:15.523904+00:00",
-  "count": 10,
+  "generated_at": "2026-12-23T04:47:41.790691+00:00",
+  "count": 11,
   "articles": [
+    {
+      "slug": "2026-12-23-EKS-IRSA-pod-without-access-key",
+      "filename": "2026-12-23-EKS-IRSA-pod-without-access-key.md",
+      "title": "IRSA trên EKS: cho pod gọi AWS mà không cần access key",
+      "date": "2026-12-23",
+      "section": "architecture",
+      "category": "AWS Architecture",
+      "tags": [
+        "aws",
+        "eks",
+        "irsa",
+        "iam",
+        "oidc",
+        "fargate"
+      ],
+      "author": "Phú Nguyễn",
+      "summary": "Pod trên EKS lấy quyền AWS ở đâu? Bài này giải thích IRSA, vì sao chọn nó thay cho access key, role của node hay EKS Pod Identity trên cluster chạy toàn Fargate, cấu hình 7 bước cho user-service và những lỗi đã gặp khi chuyển đổi."
+    },
     {
       "slug": "2026-12-23-GitHub-Actions-OIDC-AWS",
       "filename": "2026-12-23-GitHub-Actions-OIDC-AWS.md",
